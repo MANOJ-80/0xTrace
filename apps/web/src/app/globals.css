@@ -364,6 +364,18 @@ select[class*="appearance-none"] {
 .admin-user-list-link:hover { color: var(--ox-accent); text-decoration: underline; text-underline-offset: 2px; }
 .admin-user-list-link span { color: var(--ox-muted); font-weight: 400; }
 .admin-user-detail-loading { padding: 16px; }
+.admin-messages-table td { vertical-align: top; }
+.admin-message-preview { display: -webkit-box; max-width: 420px; overflow: hidden; -webkit-box-orient: vertical; -webkit-line-clamp: 2; color: var(--ox-text); font-size: 13px; line-height: 1.5; overflow-wrap: anywhere; }
+.admin-message-email { display: inline-block; }
+.admin-message-email:hover { color: var(--ox-accent); text-decoration: underline; text-underline-offset: 2px; }
+.admin-message-detail-row td { padding: 0; background: var(--ox-window); }
+.admin-message-detail { display: grid; gap: 14px; padding: 16px; }
+.admin-message-meta { display: flex; flex-wrap: wrap; gap: 6px 18px; color: var(--ox-muted); font-size: 12px; }
+.admin-message-body { margin: 0; color: var(--ox-text); font-size: 13px; line-height: 1.65; white-space: pre-wrap; overflow-wrap: anywhere; }
+.admin-message-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.admin-message-link { display: inline-flex; align-items: center; gap: 5px; color: var(--ox-accent); font-size: 12px; }
+.admin-message-link:hover { text-decoration: underline; text-underline-offset: 2px; }
+.admin-message-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
 @media (max-width: 900px) {
   .admin-stats { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .admin-search { max-width: none; }

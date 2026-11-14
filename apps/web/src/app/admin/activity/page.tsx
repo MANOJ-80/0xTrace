@@ -1,5 +1,13 @@
 import Link from "next/link";
-import { Activity, ArrowLeft, ChevronLeft, ChevronRight } from "lucide-react";
+import {
+  Activity,
+  ArrowLeft,
+  ChevronLeft,
+  ChevronRight,
+  Copy,
+  MessageSquare,
+  Users,
+} from "lucide-react";
 import { getServerSession } from "next-auth/next";
 import { redirect } from "next/navigation";
 import { authOptions } from "@/lib/auth";
@@ -96,9 +104,25 @@ export default async function ActivityPage({ searchParams: searchParamsPromise }
             A chronological record of submissions, edits, and deletions.
           </p>
         </div>
-        <div className="admin-activity-summary">
-          <Activity className="h-4 w-4" />
-          {result.total.toLocaleString()} event{result.total === 1 ? "" : "s"}
+        <div className="admin-page-actions">
+          <nav className="admin-page-nav" aria-label="Admin tools">
+            <Link href="/admin/users" className="admin-nav-link">
+              <Users className="h-4 w-4" />
+              People
+            </Link>
+            <Link href="/admin/messages" className="admin-nav-link">
+              <MessageSquare className="h-4 w-4" />
+              Messages
+            </Link>
+            <Link href="/admin/duplicates" className="admin-nav-link">
+              <Copy className="h-4 w-4" />
+              Duplicates
+            </Link>
+          </nav>
+          <div className="admin-activity-summary">
+            <Activity className="h-4 w-4" />
+            {result.total.toLocaleString()} event{result.total === 1 ? "" : "s"}
+          </div>
         </div>
       </header>
 

@@ -15,6 +15,7 @@ import {
   Copy,
   Download,
   ExternalLink,
+  MessageSquare,
   Pencil,
   Plus,
   RefreshCw,
@@ -352,6 +353,10 @@ export default function AdminDashboardClient() {
             <Link href="/admin/activity" className="admin-nav-link">
               <Activity className="h-4 w-4" />
               Activity
+            </Link>
+            <Link href="/admin/messages" className="admin-nav-link">
+              <MessageSquare className="h-4 w-4" />
+              Messages
             </Link>
             <Link href="/admin/duplicates" className="admin-nav-link">
               <Copy className="h-4 w-4" />
