@@ -39,6 +39,14 @@ const nextConfig = {
       },
     ];
   },
+  async rewrites() {
+    return [
+      {
+        source: "/share/company/:slug",
+        destination: "/companies/:slug",
+      },
+    ];
+  },
 };
 
 export default nextConfig;

@@ -141,7 +141,7 @@ select[class*="appearance-none"] {
 .experience-list { border-top: 1px solid var(--ox-edge); }
 .experience-card {
   display: grid;
-  grid-template-columns: minmax(180px, 1.05fr) minmax(140px, .8fr) auto minmax(170px, auto);
+  grid-template-columns: minmax(180px, 1.05fr) minmax(140px, .8fr) auto minmax(170px, auto) auto;
   align-items: center;
   gap: 20px;
   min-height: 72px;
@@ -150,7 +150,9 @@ select[class*="appearance-none"] {
   background: transparent;
   transition: background-color .16s var(--ease-out);
 }
+.experience-card-main { display: contents; }
 .experience-card:hover { background: #EEECE6; }
+.experience-card:focus-within { outline: 2px solid var(--ox-accent); outline-offset: -2px; }
 .experience-company-role { min-width: 0; }
 .experience-company-role h3 { margin: 0; color: var(--ox-ink); font-size: 14px; font-weight: 500; line-height: 1.35; }
 .experience-company-role p { margin: 3px 0 0; color: var(--ox-text); font-size: 12px; line-height: 1.4; }
@@ -561,6 +563,7 @@ select[class*="appearance-none"] {
   .experience-outcome { grid-column: 2; grid-row: 1; justify-self: end; }
   .experience-card-meta { grid-column: 2; grid-row: 2; justify-self: end; }
   .experience-card-meta .font-mono, .experience-card-arrow { display: none; }
+  .experience-card > button { grid-column: 1 / -1; justify-self: start; }
   .about-page { padding-top: 0; }
   .about-hero { padding: 8px 0 20px; }
   .about-hero .page-title { font-size: 30px; }

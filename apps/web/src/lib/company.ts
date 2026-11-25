@@ -59,3 +59,27 @@ export function mostCommonName(counts: Map<string, number>): string {
   }
   return best || "Unknown";
 }
+
+const COMPANY_ALIASES: Record<string, string> = {
+  amazon_com: "amazon",
+  amazon_development: "amazon",
+  amazon_development_centre: "amazon",
+  amazon_development_center: "amazon",
+};
+
+const COMPANY_DISPLAY_NAMES: Record<string, string> = {
+  amazon: "Amazon",
+};
+
+export function canonicalCompanyKey(name?: string | null): string {
+  const key = normalizeCompanyKey(name);
+  return COMPANY_ALIASES[key] || key;
+}
+
+export function companySlug(name?: string | null): string {
+  return canonicalCompanyKey(name).replace(/_/g, "-");
+}
+
+export function companyNameForKey(key: string, fallback?: string | null): string {
+  return COMPANY_DISPLAY_NAMES[key] || fallback || key.replace(/_/g, " ");
+}
