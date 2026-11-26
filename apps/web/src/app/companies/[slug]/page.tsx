@@ -42,8 +42,22 @@ export async function generateMetadata({ params }: CompanyPageProps): Promise<Me
       description,
       type: "website",
       siteName: "0xTrace",
+      url: `/share/company/${slug}`,
+      images: [
+        {
+          url: "/og",
+          width: 1200,
+          height: 630,
+          alt: "0xTrace campus interview experiences",
+        },
+      ],
     },
-    twitter: { card: "summary_large_image", title: `${company.displayName} interview experiences | 0xTrace`, description },
+    twitter: {
+      card: "summary_large_image",
+      title: `${company.displayName} interview experiences | 0xTrace`,
+      description,
+      images: ["/og"],
+    },
   };
 }
 
