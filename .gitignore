@@ -47,6 +47,8 @@ dist/
 build/
 coverage/
 
-# Verification runtime output
-verify/results/
-verify/.auth/
+# Verification suite and runtime output
+verify/
+
+# Local design notes
+Initial_Design.md
