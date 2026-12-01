@@ -52,3 +52,7 @@ verify/
 
 # Local design notes
 Initial_Design.md
+
+# Agent guidance and local skills
+AGENTS.md
+.agents/

@@ -10,19 +10,15 @@ PDF → text lines → document model → LLM detail pass → validation → pre
 
 ## 1. Text layer
 
-`apps/api/app/pdf_text.py` extracts text with layout preserved:
+`apps/web/src/app/api/extract/route.ts` extracts text in order:
 
-1. `pdftotext -layout` (poppler) — keeps lines, bullets, and label/value columns.
-2. `pypdf` — fallback when poppler is unavailable.
-3. `pdftoppm` + `tesseract` — last resort for scanned PDFs.
+1. `unpdf` (`apps/web/src/lib/pdf-extract.ts`) — pure-JS extraction, runs first on both Vercel serverless and local dev.
+2. Python (`apps/api/app/pdf_text.py`) — local fallback when `unpdf` returns no text, trying `pdftotext -layout`, `pypdf`, and `pdftoppm` + `tesseract` OCR.
+3. `pdftotext -layout` — direct binary fallback if Python is unavailable.
 
-Text is normalised first: CRLF, zero-width characters, soft hyphens, non-breaking
-spaces, control characters, and runs of blank lines. The result carries a
-`method` of `layout`, `native`, or `ocr`.
+In the Python parser, text is normalised first: CRLF, zero-width characters, soft hyphens, non-breaking spaces, control characters, and runs of blank lines. The result carries a `method` of `unpdf`, `layout`, `native`, `ocr`, or `pdftotext`.
 
-`route.ts` spawns the Python module with the PDF on stdin, so nothing is written
-to disk. If the Python environment is missing, the route falls back to
-`pdftotext -layout` directly.
+`route.ts` spawns any local fallback with the PDF on stdin, so nothing is written to disk.
 
 ## 2. Document model
 
@@ -103,9 +99,9 @@ node eval/extraction/run.js --extractor=both   # compare pass rates
 node eval/extraction/run.js --verbose          # per-round detail
 ```
 
-- `expectations.json` splits the fixtures into a **tuning** set and a
-  **holdout** set. Caterpillar and Dover are holdouts and must not drive rule
-  changes.
+- `expectations.example.json` provides the schema for local `expectations.json`
+  files, splitting fixtures into a **tuning** set and a **holdout** set so
+  holdouts do not drive rule changes.
 - Fixture PDFs are local files under `samplepdfs/` and `data/`. The runner
   prints `fixture not present, skipped` for any that are missing, so a fresh
   clone reports the cases it can run.
@@ -115,9 +111,8 @@ node eval/extraction/run.js --verbose          # per-round detail
 - `company_llm` / `candidate_llm` mark fields that the deterministic pass may
   leave empty because only the LLM can recover them.
 - Default to `unpdf` because that is what production uses. The layout path can
-  read a glyph that `unpdf` misses, and the reverse also happens: on
-  `CAT_MOHNISH S.pdf`, `pdftotext` drops the leading `R` in `Round-3`, so the
-  layout path finds two rounds where the document has three.
+  read a glyph that `unpdf` misses, and the reverse also happens when `pdftotext`
+  drops a leading character on a round heading.
 
 A fix that only makes one PDF pass is not a fix. Change a general rule, then run
 the whole set on both extractors, holdouts included.
