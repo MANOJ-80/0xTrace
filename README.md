@@ -126,7 +126,13 @@ npm install
 
 ### 2. Configure the web app
 
-Create `apps/web/.env.local`:
+Copy the example environment file:
+
+```bash
+cp apps/web/.env.example apps/web/.env.local
+```
+
+Or create `apps/web/.env.local` manually:
 
 ```env
 MONGODB_URI=mongodb+srv://...
@@ -235,6 +241,8 @@ npm run build
 ---
 
 ## Feedback and contributions
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for local setup with Docker MongoDB, dummy seed data (`npm run seed:demo`), dev-only sign-in, and the E2E PR checklist.
 
 Found a bug, spotted an incorrect record, or have an idea for the archive? Open
 an issue on GitHub:

@@ -56,3 +56,7 @@ Initial_Design.md
 # Agent guidance and local skills
 AGENTS.md
 .agents/
+
+# Unused placeholder directories
+infra/
+packages/

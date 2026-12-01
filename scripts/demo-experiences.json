@@ -1,0 +1,630 @@
+{
+  "dataset_metadata": {
+    "version": "demo-1.0",
+    "generated_at": "2026-01-15T10:00:00.000Z",
+    "description": "Anonymized dummy interview experiences for local development and contributor testing."
+  },
+  "experiences": [
+    {
+      "id": "demo-001",
+      "author": {
+        "email": "demo.student1@psgitech.ac.in",
+        "name": "Aarav K"
+      },
+      "created_at": "2026-01-10T09:30:00.000Z",
+      "updated_at": "2026-01-10T09:30:00.000Z",
+      "moderation_status": "published",
+      "source": {
+        "file_name": "demo-001.pdf",
+        "page_count": 2
+      },
+      "candidate": {
+        "name": "Aarav K",
+        "department": "CSE",
+        "degree": "B.E.",
+        "college": "PSG iTech",
+        "cgpa": 8.6
+      },
+      "company": {
+        "name": "Zoho",
+        "normalized_name": "zoho"
+      },
+      "job": {
+        "role": "Member Technical Staff",
+        "employment_type": "Full-time",
+        "location": "Chennai"
+      },
+      "timeline": {
+        "month": "September",
+        "year": 2025,
+        "drive_type": "On-Campus"
+      },
+      "eligibility": {
+        "min_cgpa": 7.0,
+        "branches_eligible": ["CSE", "IT", "ECE"],
+        "history_of_arrears": false,
+        "standing_arrears": false
+      },
+      "compensation": {
+        "ctc": "8.4 LPA",
+        "base": "7.5 LPA",
+        "stipend": "20,000 / month"
+      },
+      "rounds": [
+        {
+          "sequence": 1,
+          "name": "Aptitude & C Output",
+          "type": "Aptitude",
+          "mode": "Offline",
+          "duration": "60 mins",
+          "difficulty": "Easy-Medium",
+          "description": "20 MCQs covering pointers, recursion, and quantitative aptitude.",
+          "raw_content": "20 MCQs covering pointers, recursion, and quantitative aptitude.",
+          "questions": [
+            {
+              "question": "Predict the output of a recursive pointer-increment C snippet.",
+              "topic": "C/C++",
+              "difficulty": "Medium",
+              "category": "technical"
+            }
+          ],
+          "coding": { "problem_count": 0, "problems": [] }
+        },
+        {
+          "sequence": 2,
+          "name": "Programming Round",
+          "type": "Coding",
+          "mode": "Offline",
+          "duration": "90 mins",
+          "difficulty": "Medium",
+          "description": "Solve 5 pattern and array manipulation problems without built-in sort helpers.",
+          "raw_content": "Solve 5 pattern and array manipulation problems without built-in sort helpers.",
+          "questions": [],
+          "coding": {
+            "problem_count": 2,
+            "problems": [
+              {
+                "title": "Alternating Sort",
+                "description": "Rearrange an array so the largest, smallest, second largest, second smallest appear in order.",
+                "difficulty": "Medium",
+                "language": "Java",
+                "topics": ["Arrays", "Sorting"]
+              },
+              {
+                "title": "Balanced Parentheses Minimum Removals",
+                "description": "Return the minimum number of parentheses to remove to make a string valid.",
+                "difficulty": "Medium",
+                "language": "Java",
+                "topics": ["Strings", "Stack"]
+              }
+            ]
+          }
+        },
+        {
+          "sequence": 3,
+          "name": "Technical Interview",
+          "type": "Technical",
+          "mode": "In-Person",
+          "duration": "45 mins",
+          "difficulty": "Medium",
+          "description": "Deep dive into DBMS normalization, indexing, and final-year project architecture.",
+          "raw_content": "Deep dive into DBMS normalization, indexing, and final-year project architecture.",
+          "questions": [
+            {
+              "question": "Explain B+ Tree indexing and why databases prefer it over binary search trees.",
+              "topic": "DBMS & SQL",
+              "difficulty": "Medium",
+              "category": "technical"
+            },
+            {
+              "question": "How does TCP ensure reliable ordered delivery?",
+              "topic": "Computer Networks",
+              "difficulty": "Easy",
+              "category": "technical"
+            }
+          ],
+          "coding": { "problem_count": 0, "problems": [] }
+        }
+      ],
+      "outcome": {
+        "status": "Selected",
+        "offer_type": "FTE + Internship",
+        "candidates_appeared": 180,
+        "candidates_selected": 12
+      },
+      "tips": [
+        "Practice writing clean loops without relying on heavy STL/Collections shortcuts.",
+        "Know every table and API endpoint in your resume project."
+      ],
+      "mistakes": [
+        "Skipping edge-case checks for empty arrays in the coding round."
+      ],
+      "conclusion": "Clear fundamentals in C, arrays, and DBMS carried most of the process.",
+      "contacts": {},
+      "additional_information": [],
+      "quality": { "score": 92, "issues": [] },
+      "raw_text": "Company: Zoho\nRole: Member Technical Staff\nOutcome: Selected\nRound 1: Aptitude & C Output\nRound 2: Programming Round\nRound 3: Technical Interview"
+    },
+    {
+      "id": "demo-002",
+      "author": {
+        "email": "demo.student2@psgitech.ac.in",
+        "name": "Divya R"
+      },
+      "created_at": "2026-01-11T11:15:00.000Z",
+      "updated_at": "2026-01-11T11:15:00.000Z",
+      "moderation_status": "published",
+      "source": {
+        "file_name": "demo-002.pdf",
+        "page_count": 3
+      },
+      "candidate": {
+        "name": "Divya R",
+        "department": "IT",
+        "degree": "B.Tech",
+        "college": "PSG iTech",
+        "cgpa": 8.9
+      },
+      "company": {
+        "name": "Chargebee",
+        "normalized_name": "chargebee"
+      },
+      "job": {
+        "role": "Software Engineer Intern",
+        "employment_type": "Internship",
+        "location": "Chennai"
+      },
+      "timeline": {
+        "month": "October",
+        "year": 2025,
+        "drive_type": "On-Campus"
+      },
+      "eligibility": {
+        "min_cgpa": 7.5,
+        "branches_eligible": ["CSE", "IT"],
+        "history_of_arrears": false,
+        "standing_arrears": false
+      },
+      "compensation": {
+        "ctc": "12 LPA",
+        "stipend": "35,000 / month"
+      },
+      "rounds": [
+        {
+          "sequence": 1,
+          "name": "Online Assessment",
+          "type": "Online Assessment",
+          "mode": "Online",
+          "platform": "HackerRank",
+          "duration": "75 mins",
+          "difficulty": "Medium-Hard",
+          "description": "2 DSA problems and 10 REST API / SQL MCQs.",
+          "raw_content": "2 DSA problems and 10 REST API / SQL MCQs.",
+          "questions": [
+            {
+              "question": "Difference between HTTP PUT and PATCH with an idempotency example.",
+              "topic": "Backend & APIs",
+              "difficulty": "Easy",
+              "category": "technical"
+            }
+          ],
+          "coding": {
+            "problem_count": 1,
+            "problems": [
+              {
+                "title": "Merge Overlapping Billing Windows",
+                "description": "Given subscription interval pairs, merge overlapping ranges and return total active days.",
+                "difficulty": "Medium",
+                "platform": "HackerRank",
+                "language": "Python",
+                "topics": ["Intervals", "Sorting"]
+              }
+            ]
+          }
+        },
+        {
+          "sequence": 2,
+          "name": "System & Backend Discussion",
+          "type": "Technical",
+          "mode": "Online",
+          "duration": "60 mins",
+          "difficulty": "Medium",
+          "description": "Designed a simple rate limiter and discussed database transactions.",
+          "raw_content": "Designed a simple rate limiter and discussed database transactions.",
+          "questions": [
+            {
+              "question": "How would you design a per-user API rate limiter using Redis or a database?",
+              "topic": "System Design",
+              "difficulty": "Medium",
+              "category": "technical"
+            },
+            {
+              "question": "Explain ACID properties and isolation levels.",
+              "topic": "DBMS & SQL",
+              "difficulty": "Medium",
+              "category": "technical"
+            }
+          ],
+          "coding": { "problem_count": 0, "problems": [] }
+        },
+        {
+          "sequence": 3,
+          "name": "HR & Culture Fit",
+          "type": "HR",
+          "mode": "Online",
+          "duration": "30 mins",
+          "difficulty": "Easy",
+          "description": "Discussed teamwork, conflict resolution, and internship expectations.",
+          "raw_content": "Discussed teamwork, conflict resolution, and internship expectations.",
+          "questions": [
+            {
+              "question": "Tell me about a time you disagreed with a teammate on an implementation choice.",
+              "topic": "HR & Behavioral",
+              "difficulty": "Easy",
+              "category": "behavioral"
+            }
+          ],
+          "coding": { "problem_count": 0, "problems": [] }
+        }
+      ],
+      "outcome": {
+        "status": "Selected",
+        "offer_type": "Internship + PPO",
+        "candidates_appeared": 95,
+        "candidates_selected": 4
+      },
+      "tips": [
+        "Revise HTTP status codes, idempotency, and SQL joins before backend interviews."
+      ],
+      "mistakes": [],
+      "conclusion": "Structured thinking during the rate-limiter design question helped stand out.",
+      "contacts": {},
+      "additional_information": [],
+      "quality": { "score": 95, "issues": [] },
+      "raw_text": "Company: Chargebee\nRole: Software Engineer Intern\nOutcome: Selected"
+    },
+    {
+      "id": "demo-003",
+      "author": {
+        "email": "demo.student3@psgitech.ac.in",
+        "name": "Karthik M"
+      },
+      "created_at": "2026-01-12T14:20:00.000Z",
+      "updated_at": "2026-01-12T14:20:00.000Z",
+      "moderation_status": "published",
+      "source": {
+        "file_name": "demo-003.pdf",
+        "page_count": 2
+      },
+      "candidate": {
+        "name": "Karthik M",
+        "department": "CSE",
+        "degree": "B.E.",
+        "college": "PSG iTech",
+        "cgpa": 8.1
+      },
+      "company": {
+        "name": "Caterpillar",
+        "normalized_name": "caterpillar"
+      },
+      "job": {
+        "role": "Associate Software Engineer",
+        "employment_type": "Full-time",
+        "location": "Chennai"
+      },
+      "timeline": {
+        "month": "August",
+        "year": 2025,
+        "drive_type": "On-Campus"
+      },
+      "eligibility": {
+        "min_cgpa": 7.0,
+        "branches_eligible": ["CSE", "IT", "ECE", "EEE"],
+        "history_of_arrears": false,
+        "standing_arrears": false
+      },
+      "compensation": {
+        "ctc": "9.5 LPA"
+      },
+      "rounds": [
+        {
+          "sequence": 1,
+          "name": "Online Assessment",
+          "type": "Online Assessment",
+          "mode": "Online",
+          "platform": "Mettl",
+          "duration": "60 mins",
+          "difficulty": "Medium",
+          "description": "Aptitude, OS/OOP MCQs, and 2 medium coding questions.",
+          "raw_content": "Aptitude, OS/OOP MCQs, and 2 medium coding questions.",
+          "questions": [
+            {
+              "question": "Difference between process and thread, and what causes a deadlock?",
+              "topic": "Operating Systems",
+              "difficulty": "Easy",
+              "category": "technical"
+            }
+          ],
+          "coding": {
+            "problem_count": 1,
+            "problems": [
+              {
+                "title": "Subarray Sum Equals K",
+                "description": "Count the number of continuous subarrays whose sum equals K.",
+                "difficulty": "Medium",
+                "platform": "Mettl",
+                "language": "C++",
+                "topics": ["Hash Map", "Prefix Sum"]
+              }
+            ]
+          }
+        },
+        {
+          "sequence": 2,
+          "name": "Technical + Managerial Round",
+          "type": "Technical",
+          "mode": "In-Person",
+          "duration": "40 mins",
+          "difficulty": "Medium",
+          "description": "OOP concepts, cloud deployment basics, and teamwork scenarios.",
+          "raw_content": "OOP concepts, cloud deployment basics, and teamwork scenarios.",
+          "questions": [
+            {
+              "question": "Explain polymorphism with compile-time vs runtime examples.",
+              "topic": "Object Oriented Programming",
+              "difficulty": "Easy",
+              "category": "technical"
+            },
+            {
+              "question": "What is the difference between a Docker container and a virtual machine?",
+              "topic": "DevOps & Containers",
+              "difficulty": "Easy",
+              "category": "technical"
+            }
+          ],
+          "coding": { "problem_count": 0, "problems": [] }
+        }
+      ],
+      "outcome": {
+        "status": "Not Selected",
+        "candidates_appeared": 210,
+        "candidates_selected": 14
+      },
+      "tips": [
+        "Explain your thought process aloud even when stuck on a follow-up."
+      ],
+      "mistakes": [
+        "Could not clearly explain one of the AWS services listed on my resume."
+      ],
+      "conclusion": "Good practice for core CS fundamentals and resume honesty.",
+      "contacts": {},
+      "additional_information": [],
+      "quality": { "score": 88, "issues": [] },
+      "raw_text": "Company: Caterpillar\nRole: Associate Software Engineer\nOutcome: Not Selected"
+    },
+    {
+      "id": "demo-004",
+      "author": {
+        "email": "demo.student4@psgitech.ac.in",
+        "name": "Sneha V"
+      },
+      "created_at": "2026-01-13T16:45:00.000Z",
+      "updated_at": "2026-01-13T16:45:00.000Z",
+      "moderation_status": "published",
+      "source": {
+        "file_name": "demo-004.pdf",
+        "page_count": 2
+      },
+      "candidate": {
+        "name": "Sneha V",
+        "department": "ECE",
+        "degree": "B.E.",
+        "college": "PSG iTech",
+        "cgpa": 8.4
+      },
+      "company": {
+        "name": "Kinaxis",
+        "normalized_name": "kinaxis"
+      },
+      "job": {
+        "role": "Software Developer",
+        "employment_type": "Full-time",
+        "location": "Chennai"
+      },
+      "timeline": {
+        "month": "November",
+        "year": 2025,
+        "drive_type": "On-Campus"
+      },
+      "eligibility": {
+        "min_cgpa": 7.5,
+        "branches_eligible": ["CSE", "IT", "ECE"],
+        "history_of_arrears": false,
+        "standing_arrears": false
+      },
+      "compensation": {
+        "ctc": "11 LPA"
+      },
+      "rounds": [
+        {
+          "sequence": 1,
+          "name": "Coding & DSA Screening",
+          "type": "Coding",
+          "mode": "Online",
+          "platform": "Codility",
+          "duration": "90 mins",
+          "difficulty": "Medium",
+          "description": "Two DSA problems focusing on trees and sliding window.",
+          "raw_content": "Two DSA problems focusing on trees and sliding window.",
+          "questions": [],
+          "coding": {
+            "problem_count": 2,
+            "problems": [
+              {
+                "title": "Longest Substring Without Repeating Characters",
+                "description": "Find the length of the longest substring without duplicate characters.",
+                "difficulty": "Medium",
+                "platform": "Codility",
+                "language": "JavaScript",
+                "topics": ["Sliding Window", "Strings"]
+              },
+              {
+                "title": "Level Order Traversal",
+                "description": "Return the level-order traversal of a binary tree's node values.",
+                "difficulty": "Easy",
+                "platform": "Codility",
+                "language": "JavaScript",
+                "topics": ["Trees", "BFS"]
+              }
+            ]
+          }
+        },
+        {
+          "sequence": 2,
+          "name": "Frontend & React Deep Dive",
+          "type": "Technical",
+          "mode": "Online",
+          "duration": "50 mins",
+          "difficulty": "Medium",
+          "description": "Live debugging of React state updates and event loop questions.",
+          "raw_content": "Live debugging of React state updates and event loop questions.",
+          "questions": [
+            {
+              "question": "Why does React require keys in lists, and why is array index risky as a key?",
+              "topic": "Frontend & React",
+              "difficulty": "Easy",
+              "category": "technical"
+            },
+            {
+              "question": "Explain microtasks vs macrotasks in the JavaScript event loop.",
+              "topic": "JavaScript",
+              "difficulty": "Medium",
+              "category": "technical"
+            }
+          ],
+          "coding": { "problem_count": 0, "problems": [] }
+        }
+      ],
+      "outcome": {
+        "status": "Selected",
+        "offer_type": "Full-time",
+        "candidates_appeared": 130,
+        "candidates_selected": 6
+      },
+      "tips": [
+        "Be ready to debug small React/JS snippets live during the interview."
+      ],
+      "mistakes": [],
+      "conclusion": "Clean time-complexity analysis in the first round made the technical round smoother.",
+      "contacts": {},
+      "additional_information": [],
+      "quality": { "score": 91, "issues": [] },
+      "raw_text": "Company: Kinaxis\nRole: Software Developer\nOutcome: Selected"
+    },
+    {
+      "id": "demo-005",
+      "author": {
+        "email": "demo.student5@psgitech.ac.in",
+        "name": "Vikram S"
+      },
+      "created_at": "2026-01-14T10:00:00.000Z",
+      "updated_at": "2026-01-14T10:00:00.000Z",
+      "moderation_status": "published",
+      "source": {
+        "file_name": "demo-005.pdf",
+        "page_count": 1
+      },
+      "candidate": {
+        "name": "Vikram S",
+        "department": "CSE",
+        "degree": "B.E.",
+        "college": "PSG iTech",
+        "cgpa": 7.9
+      },
+      "company": {
+        "name": "Hexaware",
+        "normalized_name": "hexaware"
+      },
+      "job": {
+        "role": "Graduate Engineer Trainee",
+        "employment_type": "Full-time",
+        "location": "Coimbatore"
+      },
+      "timeline": {
+        "month": "October",
+        "year": 2025,
+        "drive_type": "On-Campus"
+      },
+      "eligibility": {
+        "min_cgpa": 6.5,
+        "branches_eligible": ["CSE", "IT", "ECE", "MECH"],
+        "history_of_arrears": true,
+        "standing_arrears": false
+      },
+      "compensation": {
+        "ctc": "4.5 LPA"
+      },
+      "rounds": [
+        {
+          "sequence": 1,
+          "name": "Aptitude & Communication",
+          "type": "Aptitude",
+          "mode": "Online",
+          "duration": "60 mins",
+          "difficulty": "Easy",
+          "description": "Quantitative aptitude, logical reasoning, and verbal ability.",
+          "raw_content": "Quantitative aptitude, logical reasoning, and verbal ability.",
+          "questions": [
+            {
+              "question": "Probability and time-and-work aptitude problems.",
+              "topic": "Aptitude & Puzzles",
+              "difficulty": "Easy",
+              "category": "technical"
+            }
+          ],
+          "coding": { "problem_count": 0, "problems": [] }
+        },
+        {
+          "sequence": 2,
+          "name": "Technical + HR",
+          "type": "Technical",
+          "mode": "Online",
+          "duration": "30 mins",
+          "difficulty": "Easy",
+          "description": "Basic SQL queries, OOP definitions, and relocation questions.",
+          "raw_content": "Basic SQL queries, OOP definitions, and relocation questions.",
+          "questions": [
+            {
+              "question": "Write an SQL query to find the second highest salary in an Employees table.",
+              "topic": "DBMS & SQL",
+              "difficulty": "Easy",
+              "category": "technical"
+            },
+            {
+              "question": "Are you open to relocating across offices?",
+              "topic": "HR & Behavioral",
+              "difficulty": "Easy",
+              "category": "behavioral"
+            }
+          ],
+          "coding": { "problem_count": 0, "problems": [] }
+        }
+      ],
+      "outcome": {
+        "status": "Selected",
+        "offer_type": "Full-time",
+        "candidates_appeared": 300,
+        "candidates_selected": 38
+      },
+      "tips": [
+        "Keep SQL basics and one strong project explanation ready."
+      ],
+      "mistakes": [],
+      "conclusion": "Straightforward process focused on communication and core basics.",
+      "contacts": {},
+      "additional_information": [],
+      "quality": { "score": 90, "issues": [] },
+      "raw_text": "Company: Hexaware\nRole: Graduate Engineer Trainee\nOutcome: Selected"
+    }
+  ]
+}

@@ -1,9 +1,9 @@
 /**
- * Seed script: uploads canonical JSON dataset to MongoDB Atlas.
- * Run: node scripts/seed-mongodb.mjs
+ * Seed script: uploads canonical or demo JSON dataset to MongoDB.
+ * Run: node scripts/seed-mongodb.mjs [--demo]
  */
 import { MongoClient } from "mongodb";
-import { readFileSync } from "fs";
+import { existsSync, readFileSync } from "fs";
 import { resolve, dirname } from "path";
 import { fileURLToPath } from "url";
 
@@ -15,11 +15,19 @@ if (!MONGODB_URI) {
   process.exit(1);
 }
 
-const DB_NAME = "0xtrace";
-const dataPath = resolve(__dirname, "..", "data", "canonical", "interview_experiences_v1.3.json");
+const DB_NAME = process.env.MONGODB_DB || "0xtrace";
+const forceDemo = process.argv.includes("--demo");
+const canonicalPath = resolve(__dirname, "..", "data", "canonical", "interview_experiences_v1.3.json");
+const demoPath = resolve(__dirname, "demo-experiences.json");
+const useDemo = forceDemo || !existsSync(canonicalPath);
+const dataPath = useDemo ? demoPath : canonicalPath;
 
 async function seed() {
-  console.log("Reading canonical dataset...");
+  console.log(
+    useDemo
+      ? "Reading demo dataset (scripts/demo-experiences.json)..."
+      : "Reading canonical dataset..."
+  );
   const raw = readFileSync(dataPath, "utf-8");
   const dataset = JSON.parse(raw);
   const experiences = dataset.experiences || [];

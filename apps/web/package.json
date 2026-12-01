@@ -8,7 +8,8 @@
     "start": "next start -p 3000",
     "typecheck": "tsc --noEmit",
     "check": "npm run typecheck && npm run build",
-    "lint": "next lint"
+    "lint": "next lint",
+    "seed:demo": "node --env-file=.env.local ../../scripts/seed-mongodb.mjs --demo"
   },
   "dependencies": {
     "@paper-design/shaders-react": "^0.0.82",

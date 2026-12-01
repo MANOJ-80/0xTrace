@@ -1,13 +1,20 @@
 "use client";
 
-import { signIn } from "next-auth/react";
+import { getProviders, signIn } from "next-auth/react";
 import { useSearchParams } from "next/navigation";
-import { Lock, LogIn } from "lucide-react";
-import { Suspense } from "react";
+import { Lock, Terminal } from "lucide-react";
+import { Suspense, useEffect, useState } from "react";
 
 function LoginCard() {
   const searchParams = useSearchParams();
   const callbackUrl = searchParams.get("callbackUrl") || "/";
+  const [hasDevAuth, setHasDevAuth] = useState(false);
+
+  useEffect(() => {
+    getProviders().then((providers) => {
+      setHasDevAuth(Boolean(providers?.dev));
+    });
+  }, []);
 
   return (
     <div className="auth-page flex flex-col items-center justify-center min-h-[58vh] px-2 py-8">
@@ -39,6 +46,17 @@ function LoginCard() {
           </svg>
           Continue with Google
         </button>
+
+        {hasDevAuth && (
+          <button
+            type="button"
+            onClick={() => signIn("dev", { callbackUrl })}
+            className="ui-action-secondary w-full min-h-11"
+          >
+            <Terminal className="w-4 h-4" aria-hidden="true" />
+            Dev Sign-In (local only)
+          </button>
+        )}
       </div>
     </div>
   );
