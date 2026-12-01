@@ -92,22 +92,6 @@ export default function AboutPage() {
         </div>
       </section>
 
-      <section className="about-feedback" aria-labelledby="feedback-title">
-        <div>
-          <div className="page-kicker">Help improve 0xTrace</div>
-          <h2 id="feedback-title">Found a bug or have an idea?</h2>
-          <p>Report a problem, suggest a feature, or share another improvement on GitHub.</p>
-        </div>
-        <a
-          href="https://github.com/MANOJ-80/0xTrace/issues/new/choose"
-          target="_blank"
-          rel="noreferrer"
-          className="ui-action-secondary"
-        >
-          Create a GitHub issue <ArrowUpRight size={16} aria-hidden="true" />
-        </a>
-      </section>
-
       <section className="about-cta">
         <div>
           <div className="page-kicker">Pass it forward</div>
@@ -147,18 +131,22 @@ export default function AboutPage() {
             </div>
           </article>
         </div>
-        <p className="about-team-note">
-          Feedback and contributions are welcome. Reach us through the profiles
-          above, or{" "}
-          <a
-            href="https://github.com/MANOJ-80/0xTrace/issues/new/choose"
-            target="_blank"
-            rel="noreferrer"
-          >
-            open an issue on GitHub
-          </a>
-          .
-        </p>
+      </section>
+
+      <section className="about-feedback" aria-labelledby="feedback-title">
+        <div>
+          <div className="page-kicker">Help improve 0xTrace</div>
+          <h2 id="feedback-title">Found a bug, have an idea, or want to contribute?</h2>
+          <p>Report a problem, suggest a feature, or contribute code on GitHub.</p>
+        </div>
+        <a
+          href="https://github.com/MANOJ-80/0xTrace"
+          target="_blank"
+          rel="noreferrer"
+          className="ui-action-secondary"
+        >
+          Open on GitHub <ArrowUpRight size={16} aria-hidden="true" />
+        </a>
       </section>
     </div>
   );
