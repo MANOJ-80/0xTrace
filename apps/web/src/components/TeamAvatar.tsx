@@ -24,7 +24,7 @@ export default function TeamAvatar() {
       target="_blank"
       rel="noreferrer"
       className="about-team-avatar-link"
-      aria-label="Open Manoj Ganesan's portfolio"
+      aria-label="Open Manoj G's portfolio"
     >
       <span className="about-team-avatar-metal" aria-hidden="true">
         {webglAvailable && (

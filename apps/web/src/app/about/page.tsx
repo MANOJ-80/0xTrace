@@ -101,7 +101,7 @@ export default function AboutPage() {
         <Link href="/contribute" className="ui-action-primary">Share your experience <ArrowRight size={16} /></Link>
       </section>
 
-      <section className="about-team" aria-labelledby="team-title">
+      <section id="built-by" className="about-team" aria-labelledby="team-title">
         <div className="about-section-heading">
           <div className="page-kicker">Built by</div>
           <h2 id="team-title">Built by students, for students.</h2>
@@ -113,7 +113,7 @@ export default function AboutPage() {
           <article className="about-team-member">
             <TeamAvatar />
             <div className="about-team-copy">
-              <h3>Manoj Ganesan</h3>
+              <h3>Manoj G</h3>
               <p className="about-team-role">
                 Creator · Engineering and moderation
               </p>

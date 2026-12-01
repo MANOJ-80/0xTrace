@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { GeistSans } from "geist/font/sans";
 import { GeistMono } from "geist/font/mono";
 import "./globals.css";
@@ -88,7 +89,14 @@ export default function RootLayout({
               <Link href="/terms" className="hover:text-ox-ink transition-colors">Terms</Link>
               <Link href="/contact" className="hover:text-ox-ink transition-colors">Contact</Link>
             </nav>
-            <span className="text-xs text-ox-text">&copy; {new Date().getFullYear()}</span>
+            <div className="flex flex-wrap items-center gap-3">
+              <Link href="/about#built-by" className="footer-built-by">
+                <img src="/team/manoj-ganesan.webp" alt="" className="footer-built-by-avatar" />
+                <span>Built by</span>
+                <ArrowUpRight size={13} className="footer-built-by-arrow" aria-hidden="true" />
+              </Link>
+              <span className="text-xs text-ox-text">&copy; {new Date().getFullYear()}</span>
+            </div>
           </div>
         </footer>
         </Providers>
